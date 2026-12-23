@@ -1,32 +1,65 @@
 # E-commerce Platform Settlements Reconciliation
 
-A general reconciliation workflow for e-commerce platform settlements — Salla, Tamara, and Tabby — by Mostafa Elsayed Mohamed, Chief Accountant. This documentation describes processes only and contains no company data or figures.
+![Screenshot](screenshots/screenshot-1.png)
 
-## Problem
+## The Problem
+Weekly platform statements (Salla, Tamara, Tabby style) rarely match bank transfers, and differences hide for months.
 
-Platform settlements combine sales, fees, refunds, taxes, and payouts in different report formats, making it hard to match what was sold with what reached the bank.
+## The Solution
+Reconcile every statement: gross − commission − VAT − fees = expected transfer, compared to the bank amount received.
 
-## Solution
+## Features
+- Statement-by-statement difference flagging
+- Summary by platform with open differences
+- Platform wallet with running balance
+- Ready journal-entry guidance
+- Professional formatting, filters, frozen panes and print setup
+- Sample data included — clearly dummy names and numbers, replace with your own
+- Yellow cells are inputs; white cells are formulas
 
-A structured reconciliation that ties each platform settlement report to sales records, accounting entries, and bank deposits, with differences tracked until cleared.
+## How to Use
+Enter each statement and the bank amount received. The Difference column must be zero.
 
-## Workflow
+## Demo vs Full Version
+This repository contains a **free demo** (`Platform-Settlements-Reconciliation-DEMO.xlsx`) with sample data and core sections only.
+The **full version** (`Platform-Settlements-Reconciliation.xlsx`) includes all sheets, summaries and checks.
 
-1. Download settlement and transaction reports from each platform
-2. Classify sales, fees, refunds, chargebacks, and VAT components
-3. Match settlement totals to sales records by period and channel
-4. Reconcile payouts to bank receipts and identify timing differences
-5. Record accounting entries for revenue, fees, and receivables
-6. Age and follow up unmatched or pending settlement items
-7. Summarize channel performance for sales reporting
+**Price: $49** for this template — **Complete Accounting Templates Bundle (all 11 templates): $149**.
+Contact the author to purchase the full version.
 
-## Controls
+## Screenshots
+![Screenshot 1](screenshots/screenshot-1.png)
+![Screenshot 2](screenshots/screenshot-2.png)
 
-- Settlement-to-bank tie-out for every payout
-- Fee and refund review against platform terms
-- Aging of unsettled balances with follow-up notes
-- Month-end cut-off checks for in-transit settlements
+---
 
-## Tools
+# تسويات ومطابقة منصات التجارة الإلكترونية
 
-Advanced Excel · Google Sheets · QuickBooks Online · Zoho Books
+## المشكلة
+كشوف المنصات الأسبوعية (سلة وتمارا وتابي) نادرًا ما تطابق تحويلات البنك، والفروقات بتستخبى شهور.
+
+## الحل
+طابق كل كشف: الإجمالي − العمولة − الضريبة − الرسوم = التحويل المتوقع، مقارنة بالمستلم في البنك.
+
+## المميزات
+- تنبيه فرق لكل كشف على حدة
+- ملخص حسب المنصة بالفروقات المفتوحة
+- محفظة منصة برصيد جارٍ
+- إرشاد جاهز لقيد التسوية
+- تنسيق احترافي وفلاتر وتجميد عناوين وإعداد طباعة
+- بيانات تجريبية مرفقة — أسماء وأرقام وهمية واضحة، استبدلها ببياناتك
+- الخلايا الصفراء إدخال، والبيضاء معادلات
+
+## طريقة الاستخدام
+أدخل كل كشف والمبلغ المستلم في البنك، وعمود الفرق لازم يبقى صفر.
+
+## النسخة التجريبية مقابل الكاملة
+هذا المستودع يحتوي **نسخة تجريبية مجانية** (`Platform-Settlements-Reconciliation-DEMO.xlsx`) ببيانات مثال والأقسام الأساسية فقط.
+**النسخة الكاملة** (`Platform-Settlements-Reconciliation.xlsx`) تشمل كل الشيتات والملخصات والفحوصات.
+
+**السعر: 49 دولار** لهذا القالب — **حزمة القوالب المحاسبية الكاملة (١١ قالب): ١٤٩ دولار**.
+تواصل مع المؤلف لشراء النسخة الكاملة.
+
+## صور من القالب
+![صورة ١](screenshots/screenshot-1.png)
+![صورة ٢](screenshots/screenshot-2.png)
